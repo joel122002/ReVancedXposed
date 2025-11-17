@@ -1,0 +1,52 @@
+package io.github.chbuffer.rencedxposed.youtube.video.audio
+
+import app.renced.extension.shared.patches.ForceOriginalAudioPatch
+import app.renced.extension.shared.settings.preference.ForceOriginalAudioSwitchPreference
+import io.github.chbuffer.rencedxposed.shared.misc.debugging.experimentalBooleanFeatureFlagFingerprint
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
+import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
+import io.github.chbuffer.rencedxposed.youtube.misc.settings.PreferenceScreen
+import io.github.chbuffer.rencedxposed.youtube.shared.mainActivityOnCreateFingerprint
+
+fun YoutubeHook.ForceOriginalAudio() {
+    PreferenceScreen.VIDEO.addPreferences(
+        SwitchPreference(
+            key = "revanced_force_original_audio",
+            tag = ForceOriginalAudioSwitchPreference::class.java
+        )
+    )
+
+    ::mainActivityOnCreateFingerprint.hookMethod {
+        before {
+            app.renced.extension.youtube.patches.ForceOriginalAudioPatch.setEnabled()
+        }
+    }
+
+    // Disable feature flag that ignores the default track flag
+    // and instead overrides to the user region language.
+    ::experimentalBooleanFeatureFlagFingerprint.hookMethod {
+        after {
+            if (it.args[1] == AUDIO_STREAM_IGNORE_DEFAULT_FEATURE_FLAG) {
+                it.result =
+                    ForceOriginalAudioPatch.ignoreDefaultAudioStream(it.result as Boolean)
+            }
+        }
+    }
+
+    val getFormatStreamModelGetter = ::getFormatStreamModelGetter.dexMethodList
+    val getIsDefaultAudioTrackFingerprint = getFormatStreamModelGetter[0]
+    val getAudioTrackIdFingerprint = getFormatStreamModelGetter[1]
+    val getAudioTrackDisplayNameFingerprint = getFormatStreamModelGetter[2]
+
+    getIsDefaultAudioTrackFingerprint.hookMethod {
+        val getAudioTrackIdMethod = getAudioTrackIdFingerprint.toMethod()
+        val getAudioTrackDisplayNameMethod = getAudioTrackDisplayNameFingerprint.toMethod()
+        after {
+            it.result = ForceOriginalAudioPatch.isDefaultAudioStream(
+                it.result as Boolean,
+                getAudioTrackIdMethod(it.thisObject) as String?,
+                getAudioTrackDisplayNameMethod(it.thisObject) as String?
+            )
+        }
+    }
+}

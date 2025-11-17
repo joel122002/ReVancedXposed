@@ -16,10 +16,10 @@ val gitCommitHashProvider = providers.exec {
 }.standardOutput.asText!!
 
 android {
-    namespace = "io.github.chsbuffer.revancedxposed"
+    namespace = "io.github.chbuffer.rencedxposed"
 
     defaultConfig {
-        applicationId = "io.github.chsbuffer.revancedxposed"
+        applicationId = "io.github.chbuffer.rencedxposed"
         versionCode = 32
         versionName = "1.0.$versionCode"
         val patchVersion = Properties().apply {

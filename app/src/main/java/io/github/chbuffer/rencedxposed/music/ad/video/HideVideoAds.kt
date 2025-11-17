@@ -1,0 +1,19 @@
+package io.github.chbuffer.rencedxposed.music.ad.video
+
+import app.renced.extension.music.patches.HideVideoAdsPatch
+import io.github.chbuffer.rencedxposed.music.MusicHook
+import io.github.chbuffer.rencedxposed.music.misc.settings.PreferenceScreen
+import io.github.chbuffer.rencedxposed.scopedHook
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
+
+fun MusicHook.HideVideoAds() {
+    PreferenceScreen.ADS.addPreferences(
+        SwitchPreference("revanced_music_hide_video_ads"),
+    )
+
+    ::showVideoAdsParentFingerprint.hookMethod(scopedHook(::showVideoAds.member) {
+        before { param ->
+            param.args[0] = HideVideoAdsPatch.showVideoAds(param.args[0] as Boolean)
+        }
+    })
+}

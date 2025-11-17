@@ -1,0 +1,53 @@
+package io.github.chbuffer.rencedxposed.youtube.interaction.swipecontrols
+
+import app.renced.extension.shared.settings.preference.ColorPickerWithOpacitySliderPreference
+import app.renced.extension.youtube.swipecontrols.SwipeControlsHostActivity
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.InputType
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.ListPreference
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.TextPreference
+import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
+import io.github.chbuffer.rencedxposed.youtube.misc.playertype.PlayerTypeHook
+import io.github.chbuffer.rencedxposed.youtube.misc.settings.PreferenceScreen
+import io.github.chbuffer.rencedxposed.youtube.shared.mainActivityClass
+
+fun YoutubeHook.SwipeControls() {
+//    if (is_19_43_or_greater) {
+//        PreferenceScreen.SWIPE_CONTROLS.addPreferences(
+//            SwitchPreference("revanced_swipe_change_video")
+//        )
+//    }
+
+    PreferenceScreen.SWIPE_CONTROLS.addPreferences(
+        SwitchPreference("revanced_swipe_brightness"),
+        SwitchPreference("revanced_swipe_volume"),
+        SwitchPreference("revanced_swipe_press_to_engage"),
+        SwitchPreference("revanced_swipe_haptic_feedback"),
+        SwitchPreference("revanced_swipe_save_and_restore_brightness"),
+        SwitchPreference("revanced_swipe_lowest_value_enable_auto_brightness"),
+        ListPreference("revanced_swipe_overlay_style"),
+        TextPreference("revanced_swipe_overlay_background_opacity", inputType = InputType.NUMBER),
+        TextPreference(
+            "revanced_swipe_overlay_progress_brightness_color",
+            tag = ColorPickerWithOpacitySliderPreference::class.java,
+            inputType = InputType.TEXT_CAP_CHARACTERS
+        ),
+        TextPreference(
+            "revanced_swipe_overlay_progress_volume_color",
+            tag = ColorPickerWithOpacitySliderPreference::class.java,
+            inputType = InputType.TEXT_CAP_CHARACTERS
+        ),
+        TextPreference("revanced_swipe_text_overlay_size", inputType = InputType.NUMBER),
+        TextPreference("revanced_swipe_overlay_timeout", inputType = InputType.NUMBER),
+        TextPreference("revanced_swipe_threshold", inputType = InputType.NUMBER),
+        TextPreference("revanced_swipe_volume_sensitivity", inputType = InputType.NUMBER),
+    )
+
+    dependsOn(
+        ::PlayerTypeHook,
+    )
+
+    SwipeControlsHostActivity.Companion.hookActivity(::mainActivityClass.clazz)
+
+    // TODO patch to enable/disable swipe to change video.
+}

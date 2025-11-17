@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-The primary hook entry point is [MainHook.kt](app/src/main/java/io/github/chsbuffer/revancedxposed/MainHook.kt).
+The primary hook entry point is [MainHook.kt](app/src/main/java/io/github/chbuffer/rencedxposed/MainHook.kt).
 
 ### Patch Organization and Conventions
 
@@ -14,7 +14,7 @@ Patches adhere to a specific structure:
  └ SomePatch.kt
 ```
 
--   **Project-specific patches:** [app/src/main/java/io/github/chsbuffer/revancedxposed](app/src/main/java/io/github/chsbuffer/revancedxposed)
+-   **Project-specific patches:** [app/src/main/java/io/github/chsbuffer/revancedxposed](app/src/main/java/io/github/chbuffer/rencedxposed)
 -   **Upstream patches:** [revanced-patches/patches/src/main/kotlin/app/revanced/patches](revanced-patches/patches/src/main/kotlin/app/revanced/patches)
 
 Upstream patches are included via Git submodule for reference and to utilize shared extension code. They are not modified within this project.
@@ -22,8 +22,9 @@ Upstream patches are included via Git submodule for reference and to utilize sha
 ### Example: Patch Implementation (Contoso App)
 
 #### `Fingerprints.kt`
+
 ```kotlin
-package io.github.chsbuffer.revancedxposed.contoso.misc.unlock.plus
+package io.github.chbuffer.rencedxposed.contoso.misc.unlock.plus
 
 import io.github.chsbuffer.revancedxposed.AccessFlags
 import io.github.chsbuffer.revancedxposed.fingerprint
@@ -36,11 +37,12 @@ val isPlusUnlockedFingerprint = fingerprint {
 ```
 
 #### `UnlockPlusPatch.kt`
+
 ```kotlin
-package io.github.chsbuffer.revancedxposed.contoso.misc.unlock.plus
+package io.github.chbuffer.rencedxposed.contoso.misc.unlock.plus
 
 import static de.robv.android.xposed.XC_MethodReplacement.returnConstant
-import io.github.chsbuffer.revancedxposed.contoso.ContosoHook
+import io . github . chsbuffer . revancedxposed . contoso . ContosoHook
 
 fun ContosoHook.UnlockPlus() {
     ::isPlusUnlockedFingerprint.hookMethod(returnConstant(true))
@@ -48,8 +50,9 @@ fun ContosoHook.UnlockPlus() {
 ```
 
 #### `ContosoHook.kt`
+
 ```kotlin
-package io.github.chsbuffer.revancedxposed.contoso
+package io.github.chbuffer.rencedxposed.contoso
 
 import android.app.Application
 import de.robv.android.xposed.callbacks.XC_LoadPackage
@@ -65,7 +68,7 @@ class ContosoHook(app: Application, lpparam: XC_LoadPackage.LoadPackageParam) : 
 
 ### Porting Upstream Patches
 
-The [FingerprintCompat.kt](app/src/main/java/io/github/chsbuffer/revancedxposed/FingerprintCompat.kt) utility assists in translating ReVanced Patcher API calls to DexKit Matchers. While simple fingerprints can often be directly copied, consider the following translation patterns for complex cases:
+The [FingerprintCompat.kt](app/src/main/java/io/github/chbuffer/rencedxposed/FingerprintCompat.kt) utility assists in translating ReVanced Patcher API calls to DexKit Matchers. While simple fingerprints can often be directly copied, consider the following translation patterns for complex cases:
 
 1.  **Literal Mapping:**
     If an upstream patch defines a literal within the patch file (e.g., `aLiteral = resourceMappings["id", "aLiteral"]`) for use in a fingerprint, convert it to a getter property in the corresponding `Fingerprints.kt` file.
@@ -210,6 +213,6 @@ This project shares extension code with the upstream project, located at `./reva
 
 ## Unit Testing
 
-Refer to [FingerprintsKtTest.kt](app/src/test/java/io/github/chsbuffer/revancedxposed/FingerprintsKtTest.kt) for testing examples.
+Refer to [FingerprintsKtTest.kt](app/src/test/java/io/github/chbuffer/rencedxposed/FingerprintsKtTest.kt) for testing examples.
 
 For running tests, place necessary APKs into the `./app/binaries/` directory. APK filenames should be prefixed with their respective package names (e.g., `com.example.app-1.0.0.apk`).

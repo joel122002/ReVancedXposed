@@ -13,7 +13,7 @@
 #   public *;
 #}
 
--keep class io.github.chsbuffer.revancedxposed.MainHook { <init>(); }
+-keep class io.github.chbuffer.rencedxposed.MainHook { <init>(); }
 -keepclassmembers class **.* {
     public <init>(android.content.Context, android.util.AttributeSet);
 }
@@ -25,6 +25,6 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--assumenosideeffects class app.revanced.extension.shared.settings.* {
+-assumenosideeffects class app.renced.extension.shared.settings.* {
     public <init>(...);
 }

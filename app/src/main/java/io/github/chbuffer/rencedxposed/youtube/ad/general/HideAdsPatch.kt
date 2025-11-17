@@ -1,0 +1,55 @@
+package io.github.chbuffer.rencedxposed.youtube.ad.general
+
+import android.view.View
+import app.renced.extension.shared.Logger
+import app.renced.extension.shared.Utils
+import app.renced.extension.youtube.patches.components.AdsFilter
+import de.robv.android.xposed.XC_MethodHook
+import de.robv.android.xposed.XposedHelpers
+import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
+import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
+import io.github.chbuffer.rencedxposed.youtube.misc.litho.filter.LithoFilter
+import io.github.chbuffer.rencedxposed.youtube.misc.litho.filter.addLithoFilter
+import io.github.chbuffer.rencedxposed.youtube.misc.settings.PreferenceScreen
+import io.github.chbuffer.rencedxposed.youtube.misc.verticalscroll.FixVerticalScroll
+
+fun YoutubeHook.HideAds() {
+    dependsOn(
+        ::FixVerticalScroll,
+        ::LithoFilter
+    )
+
+    PreferenceScreen.ADS.addPreferences(
+        SwitchPreference("revanced_hide_creator_store_shelf"),
+//        SwitchPreference("revanced_hide_end_screen_store_banner"),
+        SwitchPreference("revanced_hide_fullscreen_ads"),
+        SwitchPreference("revanced_hide_general_ads"),
+        SwitchPreference("revanced_hide_merchandise_banners"),
+        SwitchPreference("revanced_hide_paid_promotion_label"),
+        SwitchPreference("revanced_hide_self_sponsor_ads"),
+        SwitchPreference("revanced_hide_shopping_links"),
+        SwitchPreference("revanced_hide_view_products_banner"),
+        SwitchPreference("revanced_hide_web_search_results"),
+    )
+
+    addLithoFilter(AdsFilter())
+
+    // TODO: Hide end screen store banner
+
+    // Hide ad views
+    val adAttributionId = Utils.getResourceIdentifier("ad_attribution", "id")
+
+    XposedHelpers.findAndHookMethod(
+        View::class.java.name,
+        lpparam.classLoader,
+        "findViewById",
+        Int::class.java.name,
+        object : XC_MethodHook() {
+            override fun afterHookedMethod(param: MethodHookParam) {
+                if (param.args[0] == adAttributionId) {
+                    Logger.printDebug { "Hide Ad Attribution View" }
+                    AdsFilter.hideAdAttributionView(param.result as View)
+                }
+            }
+        })
+}
