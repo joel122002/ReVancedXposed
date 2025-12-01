@@ -87,7 +87,7 @@ class FingerprintsKtTest(val apkPath: Path) {
         val classLoader = Thread.currentThread().contextClassLoader!!
 
         val fingerprintClassList =
-            Files.walk(Path("src/main/java/io/github/chsbuffer/revancedxposed/$app"))
+            Files.walk(Path("src/main/java/io/github/chbuffer/rencedxposed/$app"))
                 .filter { Files.isRegularFile(it) && it.fileName.toString() == "Fingerprints.kt" }
                 .map {
                     // drop src/main/java

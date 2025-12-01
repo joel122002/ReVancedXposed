@@ -52,8 +52,8 @@ data class VersionInfo(val versionCode: Int, val versionName: String) {
     }
 }
 
-const val OWNER = "chsbuffer"
-const val REPO = "ReVancedXposed"
+const val OWNER = "chbuffer"
+const val REPO = "RencedXposed"
 const val currentVersionCode = BuildConfig.VERSION_CODE
 
 class UpdateChecker(private val context: Context) : CoroutineScope {
