@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.youtube.misc.litho.filter
 
-import app.renced.extension.youtube.patches.components.Filter
-import app.renced.extension.youtube.patches.components.LithoFilterPatch
+import app.revanced.extension.youtube.patches.components.Filter
+import app.revanced.extension.youtube.patches.components.LithoFilterPatch
 import de.robv.android.xposed.XC_MethodReplacement.returnConstant
 import io.github.chbuffer.rencedxposed.new
 import io.github.chbuffer.rencedxposed.scopedHook

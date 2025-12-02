@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.layout.startupshortsreset
 
-import app.renced.extension.youtube.patches.DisableResumingStartupShortsPlayerPatch
+import app.revanced.extension.youtube.patches.DisableResumingStartupShortsPlayerPatch
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook

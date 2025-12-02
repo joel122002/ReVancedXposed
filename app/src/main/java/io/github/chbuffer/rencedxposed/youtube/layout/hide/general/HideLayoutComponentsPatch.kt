@@ -1,12 +1,12 @@
 package io.github.chbuffer.rencedxposed.youtube.layout.hide.general
 
 import android.view.View
-import app.renced.extension.shared.Utils
-import app.renced.extension.youtube.patches.components.CommentsFilter
-import app.renced.extension.youtube.patches.components.CustomFilter
-import app.renced.extension.youtube.patches.components.DescriptionComponentsFilter
-import app.renced.extension.youtube.patches.components.KeywordContentFilter
-import app.renced.extension.youtube.patches.components.LayoutComponentsFilter
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.youtube.patches.components.CommentsFilter
+import app.revanced.extension.youtube.patches.components.CustomFilter
+import app.revanced.extension.youtube.patches.components.DescriptionComponentsFilter
+import app.revanced.extension.youtube.patches.components.KeywordContentFilter
+import app.revanced.extension.youtube.patches.components.LayoutComponentsFilter
 import io.github.chbuffer.rencedxposed.new
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.InputType
@@ -81,11 +81,11 @@ fun YoutubeHook.HideLayoutComponents() {
                 ),
                 NonInteractivePreference(
                     key = "revanced_hide_keyword_content_about",
-                    tag = app.renced.extension.shared.settings.preference.BulletPointPreference::class.java
+                    tag = app.revanced.extension.shared.settings.preference.BulletPointPreference::class.java
                 ),
                 NonInteractivePreference(
                     key = "revanced_hide_keyword_content_about_whole_words",
-                    tag = app.renced.extension.youtube.settings.preference.HtmlPreference::class.java
+                    tag = app.revanced.extension.youtube.settings.preference.HtmlPreference::class.java
                 ),
             ),
         ),
@@ -118,7 +118,7 @@ fun YoutubeHook.HideLayoutComponents() {
 //        SwitchPreference("revanced_hide_floating_microphone_button"),
         SwitchPreference(
             key = "revanced_hide_horizontal_shelves",
-            tag = app.renced.extension.shared.settings.preference.BulletPointSwitchPreference::class.java
+            tag = app.revanced.extension.shared.settings.preference.BulletPointSwitchPreference::class.java
         ),
         SwitchPreference("revanced_hide_image_shelf"),
         SwitchPreference("revanced_hide_latest_posts"),

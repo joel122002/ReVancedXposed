@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.youtube.interaction.copyvideourl
 
-import app.renced.extension.youtube.videoplayer.CopyVideoUrlButton
-import app.renced.extension.youtube.videoplayer.CopyVideoUrlTimestampButton
+import app.revanced.extension.youtube.videoplayer.CopyVideoUrlButton
+import app.revanced.extension.youtube.videoplayer.CopyVideoUrlTimestampButton
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook

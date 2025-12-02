@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.youtube.layout.buttons.navigation
 
 import android.widget.TextView
-import app.renced.extension.youtube.patches.NavigationButtonsPatch
+import app.revanced.extension.youtube.patches.NavigationButtonsPatch
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.PreferenceScreenPreference
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

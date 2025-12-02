@@ -27,7 +27,7 @@ fun YoutubeHook.PlaybackSpeed() {
             key = "revanced_zz_video_key", // Dummy key to force the speed settings last.
             titleKey = null,
             sorting = Sorting.UNSORTED,
-            tag = app.renced.extension.shared.settings.preference.NoTitlePreferenceCategory::class.java,
+            tag = app.revanced.extension.shared.settings.preference.NoTitlePreferenceCategory::class.java,
             preferences = settingsMenuVideoSpeedGroup
         )
     )

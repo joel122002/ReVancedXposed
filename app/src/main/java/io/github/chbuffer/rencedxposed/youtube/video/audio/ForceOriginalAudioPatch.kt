@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.youtube.video.audio
 
-import app.renced.extension.shared.patches.ForceOriginalAudioPatch
-import app.renced.extension.shared.settings.preference.ForceOriginalAudioSwitchPreference
+import app.revanced.extension.shared.patches.ForceOriginalAudioPatch
+import app.revanced.extension.shared.settings.preference.ForceOriginalAudioSwitchPreference
 import io.github.chbuffer.rencedxposed.shared.misc.debugging.experimentalBooleanFeatureFlagFingerprint
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
@@ -18,7 +18,7 @@ fun YoutubeHook.ForceOriginalAudio() {
 
     ::mainActivityOnCreateFingerprint.hookMethod {
         before {
-            app.renced.extension.youtube.patches.ForceOriginalAudioPatch.setEnabled()
+            app.revanced.extension.youtube.patches.ForceOriginalAudioPatch.setEnabled()
         }
     }
 

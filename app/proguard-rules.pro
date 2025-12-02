@@ -25,6 +25,6 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--assumenosideeffects class app.renced.extension.shared.settings.* {
+-assumenosideeffects class app.revanced.extension.shared.settings.* {
     public <init>(...);
 }

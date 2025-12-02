@@ -1,9 +1,9 @@
 package io.github.chbuffer.rencedxposed.youtube.ad.general
 
 import android.view.View
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
-import app.renced.extension.youtube.patches.components.AdsFilter
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.youtube.patches.components.AdsFilter
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedHelpers
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

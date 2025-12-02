@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.misc.backgroundplayback
 
-import app.renced.extension.youtube.patches.BackgroundPlaybackPatch
+import app.revanced.extension.youtube.patches.BackgroundPlaybackPatch
 import de.robv.android.xposed.XC_MethodReplacement.returnConstant
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

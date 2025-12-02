@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.spotify.layout.hide.createbutton
 
-import app.renced.extension.spotify.layout.hide.createbutton.HideCreateButtonPatch
+import app.revanced.extension.spotify.layout.hide.createbutton.HideCreateButtonPatch
 import io.github.chbuffer.rencedxposed.hookMethod
 import io.github.chbuffer.rencedxposed.spotify.SpotifyHook
 

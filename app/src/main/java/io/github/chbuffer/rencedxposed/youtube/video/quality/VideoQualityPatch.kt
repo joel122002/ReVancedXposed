@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.video.quality
 
-import app.renced.extension.shared.settings.preference.NoTitlePreferenceCategory
+import app.revanced.extension.shared.settings.preference.NoTitlePreferenceCategory
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.BasePreference
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.PreferenceCategory
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.PreferenceScreenPreference

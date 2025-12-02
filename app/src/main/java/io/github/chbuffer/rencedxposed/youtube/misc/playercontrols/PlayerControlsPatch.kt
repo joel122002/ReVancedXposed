@@ -5,8 +5,8 @@ import android.view.ViewGroup
 import android.view.ViewStub
 import android.widget.ImageView
 import android.widget.RelativeLayout
-import app.renced.extension.shared.Utils
-import app.renced.extension.youtube.patches.PlayerControlsPatch
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.youtube.patches.PlayerControlsPatch
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook

@@ -2,8 +2,8 @@ package io.github.chbuffer.rencedxposed.shared.misc.privacy
 
 import android.content.ClipData
 import android.content.Intent
-import app.renced.extension.shared.patches.SanitizeSharingLinksPatch
-import app.renced.extension.shared.settings.preference.NoTitlePreferenceCategory
+import app.revanced.extension.shared.patches.SanitizeSharingLinksPatch
+import app.revanced.extension.shared.settings.preference.NoTitlePreferenceCategory
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedHelpers
 import io.github.chbuffer.rencedxposed.BaseHook

@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.video.speed.button
 
-import app.renced.extension.youtube.videoplayer.PlaybackSpeedDialogButton
+import app.revanced.extension.youtube.videoplayer.PlaybackSpeedDialogButton
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook

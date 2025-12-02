@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed
 
-import app.renced.extension.shared.Logger
+import app.revanced.extension.shared.Logger
 import org.luckypray.dexkit.exceptions.NonUniqueResultException
 import org.luckypray.dexkit.result.BaseDataList
 import org.luckypray.dexkit.result.ClassDataList

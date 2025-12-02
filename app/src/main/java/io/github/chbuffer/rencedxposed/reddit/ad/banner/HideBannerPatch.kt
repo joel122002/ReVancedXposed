@@ -1,8 +1,8 @@
 package io.github.chbuffer.rencedxposed.reddit.ad.banner
 
 import android.view.View
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
 import io.github.chbuffer.rencedxposed.reddit.RedditHook
 import org.luckypray.dexkit.wrap.DexMethod
 

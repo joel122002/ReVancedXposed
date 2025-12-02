@@ -1,9 +1,9 @@
 package io.github.chbuffer.rencedxposed.youtube.interaction.downloads
 
 import android.app.Activity
-import app.renced.extension.youtube.patches.DownloadsPatch
-import app.renced.extension.youtube.settings.preference.ExternalDownloaderPreference
-import app.renced.extension.youtube.videoplayer.ExternalDownloadButton
+import app.revanced.extension.youtube.patches.DownloadsPatch
+import app.revanced.extension.youtube.settings.preference.ExternalDownloaderPreference
+import app.revanced.extension.youtube.videoplayer.ExternalDownloadButton
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.PreferenceScreenPreference
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

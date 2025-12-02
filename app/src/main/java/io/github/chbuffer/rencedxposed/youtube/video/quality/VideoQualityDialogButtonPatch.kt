@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.video.quality
 
-import app.renced.extension.youtube.videoplayer.VideoQualityDialogButton
+import app.revanced.extension.youtube.videoplayer.VideoQualityDialogButton
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook

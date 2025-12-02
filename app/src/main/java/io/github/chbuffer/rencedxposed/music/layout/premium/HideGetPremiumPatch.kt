@@ -1,9 +1,9 @@
 package io.github.chbuffer.rencedxposed.music.layout.premium
 
 import android.view.View
-import app.renced.extension.music.patches.HideGetPremiumPatch
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
+import app.revanced.extension.music.patches.HideGetPremiumPatch
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
 import io.github.chbuffer.rencedxposed.music.MusicHook
 import io.github.chbuffer.rencedxposed.music.misc.settings.PreferenceScreen
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

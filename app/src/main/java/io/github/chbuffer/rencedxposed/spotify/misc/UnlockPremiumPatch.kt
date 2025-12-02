@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.spotify.misc
 
-import app.renced.extension.shared.Logger
-import app.renced.extension.spotify.misc.UnlockPremiumPatch
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.spotify.misc.UnlockPremiumPatch
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XposedHelpers

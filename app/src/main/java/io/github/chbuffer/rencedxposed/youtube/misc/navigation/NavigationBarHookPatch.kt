@@ -5,8 +5,8 @@ import android.graphics.drawable.Drawable
 import android.view.View
 import android.view.ViewGroup
 import android.widget.FrameLayout
-import app.renced.extension.shared.Utils
-import app.renced.extension.youtube.shared.NavigationBar
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.youtube.shared.NavigationBar
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.enumValueOf
 import io.github.chbuffer.rencedxposed.scopedHook

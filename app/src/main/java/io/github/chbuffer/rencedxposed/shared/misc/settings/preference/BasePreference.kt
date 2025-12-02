@@ -7,8 +7,8 @@ import android.content.res.Resources
 import android.preference.Preference
 import android.preference.PreferenceManager
 import android.util.AttributeSet
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
 import io.github.chbuffer.rencedxposed.BuildConfig
 import io.github.chbuffer.rencedxposed.R
 import io.github.chbuffer.rencedxposed.new

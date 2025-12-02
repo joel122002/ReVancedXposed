@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.reddit.ad.general
 
-import app.renced.extension.shared.Logger
+import app.revanced.extension.shared.Logger
 import io.github.chbuffer.rencedxposed.findFieldByExactType
 import io.github.chbuffer.rencedxposed.getObjectField
 import io.github.chbuffer.rencedxposed.reddit.RedditHook

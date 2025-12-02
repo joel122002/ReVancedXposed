@@ -6,7 +6,7 @@ import android.content.Context
 import android.preference.Preference
 import android.preference.PreferenceManager
 import android.preference.PreferenceScreen
-import app.renced.extension.shared.Logger
+import app.revanced.extension.shared.Logger
 
 @Suppress("MemberVisibilityCanBePrivate")
 open class PreferenceScreenPreference(

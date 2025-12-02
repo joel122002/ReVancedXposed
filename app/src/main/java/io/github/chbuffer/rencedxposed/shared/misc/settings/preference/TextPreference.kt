@@ -3,7 +3,7 @@
 package io.github.chbuffer.rencedxposed.shared.misc.settings.preference
 
 import android.preference.Preference
-import app.renced.extension.shared.settings.preference.ResettableEditTextPreference
+import app.revanced.extension.shared.settings.preference.ResettableEditTextPreference
 
 class TextPreference(
     key: String? = null,

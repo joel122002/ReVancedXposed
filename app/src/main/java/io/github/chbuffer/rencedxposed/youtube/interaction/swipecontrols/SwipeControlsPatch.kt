@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.youtube.interaction.swipecontrols
 
-import app.renced.extension.shared.settings.preference.ColorPickerWithOpacitySliderPreference
-import app.renced.extension.youtube.swipecontrols.SwipeControlsHostActivity
+import app.revanced.extension.shared.settings.preference.ColorPickerWithOpacitySliderPreference
+import app.revanced.extension.youtube.swipecontrols.SwipeControlsHostActivity
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.InputType
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.ListPreference
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

@@ -7,8 +7,8 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.text.Html
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
 import com.google.gson.Gson
 import com.google.gson.annotations.SerializedName
 import de.robv.android.xposed.XC_MethodHook

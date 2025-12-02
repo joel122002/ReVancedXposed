@@ -1,9 +1,9 @@
 package io.github.chbuffer.rencedxposed.shared.misc.debugging
 
-import app.renced.extension.shared.patches.EnableDebuggingPatch
-import app.renced.extension.shared.settings.preference.ClearLogBufferPreference
-import app.renced.extension.shared.settings.preference.ExportLogToClipboardPreference
-import app.renced.extension.shared.settings.preference.FeatureFlagsManagerPreference
+import app.revanced.extension.shared.patches.EnableDebuggingPatch
+import app.revanced.extension.shared.settings.preference.ClearLogBufferPreference
+import app.revanced.extension.shared.settings.preference.ExportLogToClipboardPreference
+import app.revanced.extension.shared.settings.preference.FeatureFlagsManagerPreference
 import io.github.chbuffer.rencedxposed.BaseHook
 import io.github.chbuffer.rencedxposed.hookMethod
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.BasePreference

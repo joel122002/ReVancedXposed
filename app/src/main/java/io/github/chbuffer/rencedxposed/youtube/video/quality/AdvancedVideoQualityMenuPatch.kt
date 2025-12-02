@@ -2,9 +2,9 @@ package io.github.chbuffer.rencedxposed.youtube.video.quality
 
 import android.view.View
 import android.widget.ListView
-import app.renced.extension.shared.Utils
-import app.renced.extension.youtube.patches.components.AdvancedVideoQualityMenuFilter
-import app.renced.extension.youtube.patches.playback.quality.AdvancedVideoQualityMenuPatch
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.youtube.patches.components.AdvancedVideoQualityMenuFilter
+import app.revanced.extension.youtube.patches.playback.quality.AdvancedVideoQualityMenuPatch
 import io.github.chbuffer.rencedxposed.findFirstFieldByExactType
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference

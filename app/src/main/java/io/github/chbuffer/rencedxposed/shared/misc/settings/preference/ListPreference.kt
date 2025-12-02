@@ -6,8 +6,8 @@ import android.content.Context
 import android.preference.ListPreference
 import android.preference.Preference
 import android.preference.PreferenceManager
-import app.renced.extension.shared.Utils
-import app.renced.extension.shared.settings.preference.CustomDialogListPreference
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.shared.settings.preference.CustomDialogListPreference
 
 class ListPreference(
     key: String? = null,

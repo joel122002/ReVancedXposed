@@ -1,11 +1,11 @@
 package io.github.chbuffer.rencedxposed.youtube.misc.settings
 
 import android.app.Activity
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
-import app.renced.extension.shared.settings.preference.ImportExportPreference
-import app.renced.extension.shared.settings.preference.ReVancedAboutPreference
-import app.renced.extension.youtube.settings.YouTubeActivityHook
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.shared.settings.preference.ImportExportPreference
+import app.revanced.extension.shared.settings.preference.ReVancedAboutPreference
+import app.revanced.extension.youtube.settings.YouTubeActivityHook
 import de.robv.android.xposed.XC_MethodReplacement
 import de.robv.android.xposed.XposedBridge
 import io.github.chbuffer.rencedxposed.R

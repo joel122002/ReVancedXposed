@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.video.speed.remember
 
-import app.renced.extension.youtube.patches.playback.speed.RememberPlaybackSpeedPatch
+import app.revanced.extension.youtube.patches.playback.speed.RememberPlaybackSpeedPatch
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.ListPreference
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
@@ -26,7 +26,7 @@ fun YoutubeHook.RememberPlaybackSpeed() {
                 // Entries and values are set by the extension code based on the actual speeds available.
                 entriesKey = null,
                 entryValuesKey = null,
-                tag = app.renced.extension.youtube.settings.preference.CustomVideoSpeedListPreference::class.java
+                tag = app.revanced.extension.youtube.settings.preference.CustomVideoSpeedListPreference::class.java
             ),
             SwitchPreference("revanced_remember_playback_speed_last_selected"),
             SwitchPreference("revanced_remember_playback_speed_last_selected_toast")

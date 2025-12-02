@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.reddit.ad.comments
 
-import app.renced.extension.shared.Logger
+import app.revanced.extension.shared.Logger
 import io.github.chbuffer.rencedxposed.reddit.RedditHook
 
 fun RedditHook.HideCommentAds() {

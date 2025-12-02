@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.layout.hide.shorts
 
-import app.renced.extension.youtube.patches.components.ShortsFilter
+import app.revanced.extension.youtube.patches.components.ShortsFilter
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
 import io.github.chbuffer.rencedxposed.youtube.misc.litho.filter.LithoFilter

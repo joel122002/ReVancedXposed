@@ -2,7 +2,7 @@ package io.github.chbuffer.rencedxposed.youtube
 
 import android.app.Activity
 import android.app.Application
-import app.renced.extension.shared.Utils
+import app.revanced.extension.shared.Utils
 import de.robv.android.xposed.callbacks.XC_LoadPackage.LoadPackageParam
 import io.github.chbuffer.rencedxposed.BaseHook
 import io.github.chbuffer.rencedxposed.addModuleAssets

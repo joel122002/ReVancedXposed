@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed
 
 import android.app.Application
-import app.renced.extension.shared.Utils
+import app.revanced.extension.shared.Utils
 import de.robv.android.xposed.IXposedHookLoadPackage
 import de.robv.android.xposed.IXposedHookZygoteInit
 import de.robv.android.xposed.IXposedHookZygoteInit.StartupParam

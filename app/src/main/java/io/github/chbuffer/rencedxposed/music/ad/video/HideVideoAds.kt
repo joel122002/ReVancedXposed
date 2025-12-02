@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.music.ad.video
 
-import app.renced.extension.music.patches.HideVideoAdsPatch
+import app.revanced.extension.music.patches.HideVideoAdsPatch
 import io.github.chbuffer.rencedxposed.music.MusicHook
 import io.github.chbuffer.rencedxposed.music.misc.settings.PreferenceScreen
 import io.github.chbuffer.rencedxposed.scopedHook

@@ -1,8 +1,8 @@
 package io.github.chbuffer.rencedxposed.youtube.video.speed.custom
 
-import app.renced.extension.youtube.patches.components.PlaybackSpeedMenuFilter
-import app.renced.extension.youtube.patches.playback.speed.CustomPlaybackSpeedPatch
-import app.renced.extension.youtube.patches.playback.speed.CustomPlaybackSpeedPatch.customPlaybackSpeeds
+import app.revanced.extension.youtube.patches.components.PlaybackSpeedMenuFilter
+import app.revanced.extension.youtube.patches.playback.speed.CustomPlaybackSpeedPatch
+import app.revanced.extension.youtube.patches.playback.speed.CustomPlaybackSpeedPatch.customPlaybackSpeeds
 import io.github.chbuffer.rencedxposed.findFirstFieldByExactType
 import io.github.chbuffer.rencedxposed.invokeOriginalMethod
 import io.github.chbuffer.rencedxposed.scopedHook

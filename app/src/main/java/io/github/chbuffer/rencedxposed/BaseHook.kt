@@ -7,9 +7,9 @@ import android.content.Context.MODE_PRIVATE
 import android.os.Build
 import android.os.Bundle
 import android.webkit.WebView
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.StringRef
-import app.renced.extension.shared.Utils
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.StringRef
+import app.revanced.extension.shared.Utils
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XposedHelpers

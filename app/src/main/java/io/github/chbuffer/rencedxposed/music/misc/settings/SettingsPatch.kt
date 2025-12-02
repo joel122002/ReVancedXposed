@@ -1,11 +1,11 @@
 package io.github.chbuffer.rencedxposed.music.misc.settings
 
 import android.app.Activity
-import app.renced.extension.music.settings.MusicActivityHook
-import app.renced.extension.shared.Logger
-import app.renced.extension.shared.Utils
-import app.renced.extension.shared.settings.preference.ImportExportPreference
-import app.renced.extension.shared.settings.preference.ReVancedAboutPreference
+import app.revanced.extension.music.settings.MusicActivityHook
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.shared.Utils
+import app.revanced.extension.shared.settings.preference.ImportExportPreference
+import app.revanced.extension.shared.settings.preference.ReVancedAboutPreference
 import de.robv.android.xposed.XC_MethodReplacement
 import de.robv.android.xposed.XposedBridge
 import io.github.chbuffer.rencedxposed.R

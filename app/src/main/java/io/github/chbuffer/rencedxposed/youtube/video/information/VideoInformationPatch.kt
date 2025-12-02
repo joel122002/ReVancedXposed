@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.youtube.video.information
 
-import app.renced.extension.shared.Logger
-import app.renced.extension.youtube.patches.VideoInformation
+import app.revanced.extension.shared.Logger
+import app.revanced.extension.youtube.patches.VideoInformation
 import com.google.android.libraries.youtube.innertube.model.media.VideoQuality
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedBridge

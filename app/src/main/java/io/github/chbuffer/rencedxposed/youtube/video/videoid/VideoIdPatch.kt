@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.video.videoid
 
-import app.renced.extension.shared.Logger
+import app.revanced.extension.shared.Logger
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
 
 /**

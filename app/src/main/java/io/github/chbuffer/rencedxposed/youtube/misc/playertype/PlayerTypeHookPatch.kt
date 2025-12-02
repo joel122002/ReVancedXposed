@@ -2,7 +2,7 @@ package io.github.chbuffer.rencedxposed.youtube.misc.playertype
 
 import android.annotation.SuppressLint
 import android.view.View
-import app.renced.extension.youtube.patches.PlayerTypeHookPatch
+import app.revanced.extension.youtube.patches.PlayerTypeHookPatch
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook
 
 @SuppressLint("NonUniqueDexKitData")

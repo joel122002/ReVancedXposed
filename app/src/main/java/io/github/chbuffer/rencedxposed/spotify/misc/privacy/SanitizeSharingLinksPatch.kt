@@ -1,7 +1,7 @@
 package io.github.chbuffer.rencedxposed.spotify.misc.privacy
 
 import android.content.ClipData
-import app.renced.extension.spotify.misc.privacy.SanitizeSharingLinksPatch
+import app.revanced.extension.spotify.misc.privacy.SanitizeSharingLinksPatch
 import de.robv.android.xposed.XposedHelpers
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.spotify.SpotifyHook

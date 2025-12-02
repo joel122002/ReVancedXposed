@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.layout.buttons.action
 
-import app.renced.extension.youtube.patches.components.ButtonsFilter
+import app.revanced.extension.youtube.patches.components.ButtonsFilter
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.PreferenceScreenPreference
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.SwitchPreference
 import io.github.chbuffer.rencedxposed.youtube.YoutubeHook

@@ -1,6 +1,6 @@
 package io.github.chbuffer.rencedxposed.youtube.video.quality
 
-import app.renced.extension.youtube.patches.playback.quality.RememberVideoQualityPatch
+import app.revanced.extension.youtube.patches.playback.quality.RememberVideoQualityPatch
 import io.github.chbuffer.rencedxposed.getIntField
 import io.github.chbuffer.rencedxposed.scopedHook
 import io.github.chbuffer.rencedxposed.shared.misc.settings.preference.ListPreference
